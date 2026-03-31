@@ -1,0 +1,5 @@
+{
+  "name": "SleepCycle Calculator",
+  "description": "Optimize your sleep by calculating the best times to wake up or go to bed based on 90-minute sleep cycles.",
+  "requestFramePermissions": []
+}
